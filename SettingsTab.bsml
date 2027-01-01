@@ -1,0 +1,12 @@
+<settings-container>
+  <increment-setting text="Preset" value="preset" integer-only="true" min="1" max="5" increment="1" apply-on-change="true"/>
+  <toggle-setting text="Enabled" value="enabled" apply-on-change="true" bind-value="true"/>
+  <increment-setting text="High: Min Score" value="high-from" integer-only="true" min="1" max="15" increment="1" apply-on-change="true" bind-value="true"/>
+  <increment-setting text="High Strength (%)" value="high-percent" formatter="number" min="0" max="100" increment="1" apply-on-change="true" bind-value="true"/>
+  <increment-setting text="Middle: Min Score" value="middle-from" integer-only="true" min="1" max="15" increment="1" apply-on-change="true" bind-value="true"/>
+  <increment-setting text="Middle Strength (%)" value="middle-percent" formatter="number" min="0" max="100" increment="1" apply-on-change="true" bind-value="true"/>
+  <increment-setting text="Low: Min Score" value="low-from" integer-only="true" min="1" max="15" increment="1" apply-on-change="true" bind-value="true"/>
+  <increment-setting text="Low Strength (%)" value="low-percent" formatter="number" min="0" max="100" increment="1" apply-on-change="true" bind-value="true"/>
+  <increment-setting text="Bottom Strength (%)" value="bottom-percent" formatter="number" min="0" max="100" increment="1" apply-on-change="true" bind-value="true"/>
+  <increment-setting text="Duration (ms)" value="duration-ms" integer-only="true" min="10" max="300" increment="10" apply-on-change="true" bind-value="true"/>
+</settings-container>

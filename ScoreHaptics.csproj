@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net472</TargetFramework>
+    <BeatSaberDir Condition="'$(BeatSaberDir)'==''">C:\Program Files (x86)\Steam\steamapps\common\Beat Saber</BeatSaberDir>
+    <Managed>$(BeatSaberDir)\Beat Saber_Data\Managed</Managed>
+  </PropertyGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="manifest.json" LogicalName="ScoreHaptics.manifest.json" />
+    <Reference Include="$(Managed)\Main.dll;$(Managed)\HMLib.dll;$(Managed)\DataModels.dll;$(Managed)\GameplayCore.dll;$(Managed)\BeatmapCore.dll;$(Managed)\IPA.Loader.dll;$(Managed)\UnityEngine.CoreModule.dll;$(Managed)\UnityEngine.JSONSerializeModule.dll;$(Managed)\UnityEngine.VRModule.dll;$(Managed)\UnityEngine.XRModule.dll" Private="false" />
+    <Reference Include="$(BeatSaberDir)\Libs\0Harmony.dll" Private="false" />
+    <Reference Include="$(BeatSaberDir)\Plugins\BSML.dll" Private="false" />
+    <EmbeddedResource Include="SettingsTab.bsml" LogicalName="ScoreHaptics.SettingsTab.bsml" />
+  </ItemGroup>
+</Project>

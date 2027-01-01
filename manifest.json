@@ -1,0 +1,10 @@
+{
+  "$schema": "https://raw.githubusercontent.com/bsmg/BSIPA-MetadataFileSchema/master/Schema.json",
+  "id": "ScoreHaptics",
+  "name": "ScoreHaptics",
+  "author": "local",
+  "version": "0.4.1",
+  "description": "Vibration strength based on the score known at cut time.",
+  "gameVersion": "1.40.8",
+  "dependsOn": { "BSIPA": "^4.3.0", "BeatSaberMarkupLanguage": "^1.12.0" }
+}
